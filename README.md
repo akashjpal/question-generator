@@ -6,6 +6,7 @@
     />
   </a>
 </p>
+
 # Question Generator
 
 An AI-powered assessment platform. Teachers upload a PDF, an LLM generates multiple-choice questions from it, and quizzes are published with a join code so students can attempt them under a countdown timer. Teachers get performance reports; an in-app AI agent chatbot can drive the whole generate → publish flow conversationally.
