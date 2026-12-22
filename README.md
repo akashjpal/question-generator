@@ -1,3 +1,11 @@
+<p align="center">
+  <a href="https://www.buymeacoffee.com/akcraft" target="_blank">
+    <img
+      src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=akcraft&button_colour=40DCA5&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00"
+      alt="Buy Me a Coffee"
+    />
+  </a>
+</p>
 # Question Generator
 
 An AI-powered assessment platform. Teachers upload a PDF, an LLM generates multiple-choice questions from it, and quizzes are published with a join code so students can attempt them under a countdown timer. Teachers get performance reports; an in-app AI agent chatbot can drive the whole generate → publish flow conversationally.
